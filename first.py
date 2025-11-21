@@ -6,4 +6,4 @@ print(b)
 
 print(7+8)
 
-print("Guglani")
+print('Amber')
