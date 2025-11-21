@@ -3,3 +3,5 @@ print(a)
 
 b = 'Welcome to my channel'
 print(b)
+
+print(7+8)
